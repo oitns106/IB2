@@ -1,0 +1,3 @@
+https://www.googleapis.com/language/translate/v2?key=AIzaSyAKTSAauA_4NHcTpXujRx3dhSQorK5K6ds&q=
+
+https://www.googleapis.com/language/translate/v2?key=AIzaSyA9OLGShLjOB1snwbmeM4z-FN6L7J0Bqsk&q="How are you"&source=en&target=zh-TW

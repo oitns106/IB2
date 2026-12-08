@@ -1,0 +1,33 @@
+service
+
+serve
+
+server
+
+appserv=web server
+
+<?php
+  if ($_GET["v_chk"]==1) 
+  {
+      echo "您的年齡是：" . $_GET["age"] ;
+  } 
+  else 
+  {
+      echo "沒有收到";
+  }
+?>
+
+
+$_  =>函數
+$    =>變數
+
+INSERT INTO a01 (name, age, salary) VALUES ('John', 21, 66666.66);
+
+DELETE FROM a01 WHERE age=21 AND name='John';
+
+UPDATE a01 SET age=38 WHERE name='Bob';
+
+
+http://127.0.0.1:8080/test01.php?v_chk=2&age=33
+
+http://120.96.72.161:8080/test01.php?v_chk=1&age=33

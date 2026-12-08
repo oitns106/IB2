@@ -1,0 +1,5 @@
+https://www.googleapis.com/language/translate/v2?key=AIzaSyAYYinQqIEwtA8lBq3A9s_IuzYgS48ViFw&q=How are you&source=en&target=zh-TW
+
+https://www.googleapis.com/language/translate/v2?key=AIzaSyAYYinQqIEwtA8lBq3A9s_IuzYgS48ViFw&q=你好嗎&source=zh-TW&target=en
+
+https://www.googleapis.com/language/translate/v2?key=AIzaSyAYYinQqIEwtA8lBq3A9s_IuzYgS48ViFw&q=你好嗎&source=zh-TW&target=en
